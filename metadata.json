@@ -1,0 +1,6 @@
+{
+  "name": "Nearby City",
+  "description": "Always-on background location tracker that identifies your nearest recognized city or town and displays it on a persistent notification and home screen widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

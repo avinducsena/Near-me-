@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Nearby City</string>
+    <string name="notification_channel_name">Location Tracking</string>
+    <string name="notification_channel_description">Persistent status showing your nearest recognized city or town while tracking is active.</string>
+    <string name="widget_description">Shows your nearest recognized town or city and tracking status on your home screen.</string>
+    <string name="widget_title">Nearby City</string>
+    <string name="widget_status_active">TRACKING ACTIVE</string>
+    <string name="widget_status_inactive">TRACKING OFF</string>
+    <string name="widget_status_offline">OFFLINE · LAST KNOWN</string>
+    <string name="widget_subtitle_detected">Nearest town detected</string>
+    <string name="widget_subtitle_idle">Tap Start to begin tracking</string>
+    <string name="widget_action_stop">STOP</string>
+    <string name="widget_action_start">START</string>
+    <string name="action_stop_tracking">Stop Tracking</string>
+    <string name="cd_app_logo">Nearby City logo</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh location</string>
+    <string name="cd_location_pin">Nearest city location pin</string>
+    <string name="cd_toggle_tracking">Toggle location tracking</string>
+</resources>

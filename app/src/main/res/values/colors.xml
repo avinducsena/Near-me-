@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg">#FFFFFF</color>
+    <color name="widget_stroke">#D6E0EE</color>
+    <color name="widget_title">#0B1F3A</color>
+    <color name="widget_city">#0B1F3A</color>
+    <color name="widget_subtitle">#475569</color>
+    <color name="widget_meta">#64748B</color>
+    <color name="widget_status_active">#047857</color>
+    <color name="widget_status_inactive">#64748B</color>
+    <color name="widget_status_offline">#B45309</color>
+    <color name="widget_btn_stop_bg">#FEE2E2</color>
+    <color name="widget_btn_stop_text">#B91C1C</color>
+    <color name="widget_btn_start_bg">#0B1F3A</color>
+    <color name="widget_btn_start_text">#FFFFFF</color>
+</resources>
